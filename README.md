@@ -103,8 +103,8 @@ HERALD works with CNS absent. Its tests cover both cases.
 |---|---|
 | Version | 0.6.0 (`pyproject.toml` and `herald/binding.py` agree) |
 | Tag and GitHub Release | None. Tagging is the owner's decision. |
-| Tests, without CNS | 507 passed, 0 failed. cns uninstalled. Measured 2026-11-19 on the calibration batch 2 branch (base `a72c191`, which includes PR #58). |
-| Tests, with CNS | 535 passed, 0 failed. Measured 2026-11-19 on the same branch with CNS 4.1.0 installed. The `cns` CI job is the checked result once the PR is merged. |
+| Tests, without CNS | 512 passed, 0 failed. cns uninstalled. EXECUTED 2026-12-09 at `5033256` (Python 3.13). It was 507 on 2026-11-19 on the calibration batch 2 branch (base `a72c191`, which includes PR #58). |
+| Tests, with CNS | 540 passed, 0 failed. EXECUTED 2026-12-09 at `5033256` (Python 3.13) with CNS v4.4.0 installed and `HERALD_REQUIRE_CNS=1`. It was 535 on 2026-11-19 with CNS 4.1.0. The `cns` CI job is the checked result. |
 | Tests, 2026-11-19 | EXECUTED at `617ced4` (Phase 2 final pass, local, Python 3.13, fresh environment): 507 passed, 0 failed without CNS. 535 passed, 0 failed with `HERALD_REQUIRE_CNS=1` against the pinned tag v4.1.0. These match the two rows above. An earlier Phase 2 run at `1e2bcca` (2026-11-17) gave 491 and 519, with v4.0.0 also passing. Not run: CI. |
 | Test command | `python -m pytest Tests`. `conftest.py` skips the connector tests when cns is absent and the absence tests when it is present. |
 | Lint and security | ruff 0.15.22 clean (re-run 2026-11-16 before PR #49 merged; the CI lint step also passed at `5540c6e`). bandit at the CI threshold (`-ll`, medium and above) clean. One low-severity finding, `calibration.py`: the constant `VERDICT_PASS` is flagged as a possible password string. Measured 2026-11-08 at `392dfd0`; re-checked 2026-11-10 at `63ed11b` with the same result. |
