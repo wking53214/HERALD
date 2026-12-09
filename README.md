@@ -13,7 +13,7 @@ HERALD reads a document and uses fixed text patterns (not AI) to pull out six ki
 
 ## 1. Where this fits in ≡TACK
 
-≡TACK is William N. King's full library of repositories. One family inside it is the evidence spine, a five-step chain that takes a document from raw text to a stored, governed record: HERALD, then TIE, then Conservation_Kernel, then Governance_Gateway, then CCC. The chain exists so that every fact a system acts on can be traced, checked and kept. HERALD is step one. It receives a source document from whoever supplies it and hands a signed export to TIE, which records it as evidence. HERALD does not call TIE or any later step. In this README, "spine" means this five-repo chain only. The three middle hand-offs of the chain (TIE to Conservation_Kernel, and the two after it) are also shipped as library functions in the Spine repository. Spine passes its own 41 tests at its pinned versions and has no running service (EXECUTED 2026-11-19 at Spine `7717f12`). It pins HERALD at `75c17ef`, an older commit than this README's.
+≡TACK is William N. King's full library of repositories. One family inside it is the evidence spine, a five-step chain that takes a document from raw text to a stored, governed record: HERALD, then TIE, then Conservation_Kernel, then Governance_Gateway, then CCC. The chain exists so that every fact a system acts on can be traced, checked and kept. HERALD is step one. It receives a source document from whoever supplies it and hands a signed export to TIE, which records it as evidence. HERALD does not call TIE or any later step. In this README, "spine" means this five-repo chain only. The three middle hand-offs of the chain (TIE to Conservation_Kernel, and the two after it) are also shipped as library functions in the Spine repository. Spine passes its own 41 tests at its pinned versions and has no running service (EXECUTED 2026-11-19 at Spine `7717f12`). Spine's `pyproject.toml` on main (`a0e0e74`, read 2026-12-09) pins HERALD at `bd2908d`, 10 commits behind HERALD main; an earlier version of this line said `75c17ef`.
 
 ```text
 SourceDocument
@@ -94,7 +94,7 @@ HERALD works with CNS absent. Its tests cover both cases.
 - **Role in the authority matrix.** Evaluation and evidence generation for extracted facts. HERALD does not define policy, enforce, authorize or authenticate a person. A signed export shows content was not altered and which key signed it. It does not show a fact is true or that anyone may act.
 - **Distinct jobs.** Extraction (patterns), gating (admit, refuse pending a named human, or block), evidence generation (the signed handoff) and transport are separate code paths (`extract.py`, `gate.py`, `handoff.py`). Evidence verification is the receiver's job (TIE's intake, or `Handoff.from_dict(payload, trusted_keys=...)`).
 - **Fail closed.** A claim that fails integrity is blocked, a governed-determination kind is refused at construction, and a `HUMAN_CONFIRMED` label without a confirmation on file is blocked. `build` and `read` refuse to make an export unless they are given a signing key and an audience, or the in-process kind is asked for by name (EXECUTED 2026-11-17 at `1e2bcca`; the only package file changed since is `herald/golden_set.py`, INSPECTED 2026-11-19).
-- **Fail open or weaker defaults.** The default `ConfidenceGate()` admits without re-checking the source (it logs a warning; EXECUTED 2026-11-17). The confirmer allowlist is off unless a gate is built with `authorized_confirmers`, so by default any recorded name can confirm. A version 2 export, when asked for, is process-local and cannot cross a process boundary. The boundary check's lookalike table is not exhaustive. One consumer pins HERALD's code hash: CNS's `chains` workflow pins commit `d7054aa`, version 0.6.0 and that commit's hash (VERIFIED 2026-11-17 by computing the hash at that commit). That pin is six merges behind this README's commit, whose hash is different (INSPECTED 2026-11-19: merges counted from `d7054aa` to `617ced4`; CNS's workflow still pins `d7054aa`). No production system consumes HERALD.
+- **Fail open or weaker defaults.** The default `ConfidenceGate()` admits without re-checking the source (it logs a warning; EXECUTED 2026-11-17). The confirmer allowlist is off unless a gate is built with `authorized_confirmers`, so by default any recorded name can confirm. A version 2 export, when asked for, is process-local and cannot cross a process boundary. The boundary check's lookalike table is not exhaustive. One consumer pins HERALD's code hash: CNS's `chains` workflow pins commit `d7054aa`, version 0.6.0 and that commit's hash (VERIFIED 2026-11-17 by computing the hash at that commit). That pin is six merges behind this README's commit, whose hash is different (INSPECTED 2026-11-19: merges counted from `d7054aa` to `617ced4`; CNS's workflow still pinned `d7054aa` when read on CNS main on 2026-12-09). No production system consumes HERALD.
 - **Trust boundary.** The document supplier is untrusted for truth. The signing key holder is trusted for integrity. A `HumanConfirmation` is a recorded name, not a verified identity.
 
 ## 6. Status and evidence
@@ -155,3 +155,37 @@ v2 = handoff.read(doc, in_process_export=True)      # version 2: HMAC, this proc
 ```
 
 In production, load the signing key from the operator's PKCS#8 PEM file (see `docs/KEY_MANAGEMENT.md`) and give the receiver only the public key. The example generates a key in memory only to keep it short.
+
+## 9. Develop and test
+
+From a clone, in a fresh virtual environment (Python 3.11 or later):
+
+```bash
+pip install ".[dev]"
+python -m pytest Tests
+```
+
+Add the CNS extra and set `HERALD_REQUIRE_CNS=1` to run the connector tests too (`pip install ".[dev,cns]"`). Checked 2026-12-09 at `925ca1a`, Python 3.13, `.[dev]` only: 512 passed in about 3 seconds. The with-CNS run was not repeated for this note; its last recorded result is in section 6.
+
+## 10. Export fields and what a receiver must do
+
+Top-level keys of `Handoff.to_dict()` by export version (checked 2026-12-09 by building one export of each kind from the example in section 8):
+
+| Key | Version 2 | Version 3 | Version 4 | Signed |
+|---|---|---|---|---|
+| `document` (source id, standing, content hash, length, medium, segments, version, retrieved time) | yes | yes | yes | yes |
+| `herald` (`version`, `code_hash`) | yes | yes | yes | yes |
+| `admitted` (full claim records: kind, value, raw text, span, source hash, content hash, standing, confirmation fields) | yes | yes | yes | yes |
+| `refused` (claim id, kind, raw text, span, confidence, verdict, reason, opacity flags) | yes | yes | yes | yes |
+| `key_id` (`ed25519-` plus 16 hex characters for versions 3 and 4; a process-local label for version 2) | yes | yes | yes | yes |
+| `identity` (`handoff_id`, `signed_at`, `audience`, `schema`) | no | no | yes | yes |
+| `export_mac`, `export_mac_version` | yes | yes | yes | the signature itself and its version label |
+| `prepared_at`, `bundles`, `summary` | yes | yes | yes | no (informational or derived) |
+
+Checking the signature (`handoff.verify_export(payload, trusted_keys=...)` or `Handoff.from_dict(payload, trusted_keys=...)`) proves the signed fields are unchanged and were signed by a pinned key. For version 4 it also checks that the identity block is well formed. It does not check the audience, the signing time or whether the handoff ID was seen before (`herald/handoff.py`). Those duties belong to the receiver:
+
+1. Pin the signer's public key independently of the export.
+2. Refuse an export whose `identity.audience` is not the receiver's own name.
+3. Decide how old `identity.signed_at` may be (it is the signer's claim, not a trusted clock).
+4. Remember each `identity.handoff_id` and refuse a repeat.
+5. Check `herald.version` and `herald.code_hash` against the pin the receiver recorded.
