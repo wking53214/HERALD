@@ -23,7 +23,7 @@ The export signature is the boundary a consumer relies on. There are two version
 | Version 3 | Ed25519 signature with an operator-held private key | Any process holding the pinned public key | No, only with `legacy_v3_export=True` (being phased out) |
 | Version 4 | Version 3 plus a signed identity block: handoff ID, signing time, audience, schema | Any process holding the pinned public key | Yes, the default signed form (since 0.6.0) |
 
-Version 2 is an integrity check inside one process. It cannot be used across a process boundary. Version 3 is the only form a separate system can check, and it is verified against keys the consumer chooses to trust.
+Version 2 is an integrity check inside one process. It cannot be used across a process boundary. Versions 3 and 4 are the forms a separate system can check, and they are verified against keys the consumer chooses to trust.
 
 Decision MACs in the gate use the same process-local key as version 2. They are not a cross-process guarantee.
 

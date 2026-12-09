@@ -6,11 +6,11 @@ This page covers the keys HERALD uses to sign exports, what HERALD does and does
 
 **1. The process-local issuer key (version 2 exports and decision MACs).** HERALD generates 32 random bytes when the process starts. The key is never written to disk, never exported, and is lost when the process exits. It can only verify records made by the same process. There is nothing to rotate, store, or revoke, and nothing a consumer can pin.
 
-**2. The export signing key (version 3 exports).** This is an Ed25519 private key that the operator creates outside HERALD and provides as a PKCS#8 PEM file. HERALD reads it with `load_export_signing_key` and refuses any other key type. HERALD does not generate, store, rotate, or revoke this key. Those duties belong to the operator.
+**2. The export signing key (version 3 and 4 exports).** This is an Ed25519 private key that the operator creates outside HERALD and provides as a PKCS#8 PEM file. HERALD reads it with `load_export_signing_key` and refuses any other key type. HERALD does not generate, store, rotate, or revoke this key. Those duties belong to the operator.
 
 ## What HERALD provides
 
-- **Key identifier.** Each version 3 export names its key with a label: `ed25519-` followed by the first 16 hexadecimal characters of the SHA-256 hash of the public key. The label is derived from the public key and contains no secret. It is a label, not proof that the key is trusted.
+- **Key identifier.** Each signed (version 3 or 4) export names its key with a label: `ed25519-` followed by the first 16 hexadecimal characters of the SHA-256 hash of the public key. The label is derived from the public key and contains no secret. It is a label, not proof that the key is trusted.
 - **Public key export.** `export_public_pem` produces the public key in PEM form for a consumer to pin.
 - **Trusted-key verification.** `verify_export` checks a signature only against keys in the mapping the caller supplies. A signature from any other key is refused, including one whose label matches a trusted key.
 
