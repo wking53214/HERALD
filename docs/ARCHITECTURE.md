@@ -15,7 +15,7 @@ HERALD is the first of the five repositories in the evidence spine (HERALD, TIE,
 
 ## Where the trust boundary sits
 
-The export signature is the boundary a consumer relies on. There are two versions.
+The export signature is the boundary a consumer relies on. HERALD produces three versions, listed below. A legacy version 1 (no key ID) can still be verified but is never produced.
 
 | Version | Mechanism | Who can verify | Default |
 |---|---|---|---|
