@@ -7,7 +7,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 872,
       "line_start": 765,
       "related_files": [],
@@ -28,7 +28,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1196,
       "line_start": 1051,
       "related_files": [],
@@ -49,7 +49,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 4227,
       "line_start": 4137,
       "related_files": [],
@@ -70,7 +70,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 4717,
       "line_start": 4633,
       "related_files": [],
@@ -91,7 +91,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/claim.py",
+      "file": "herald/claim.py",
       "line_end": 390,
       "line_start": 280,
       "related_files": [],
@@ -112,7 +112,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/demo.py",
+      "file": "herald/demo.py",
       "line_end": 111,
       "line_start": 29,
       "related_files": [],
@@ -133,7 +133,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 484,
       "line_start": 392,
       "related_files": [],
@@ -154,7 +154,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 590,
       "line_start": 420,
       "related_files": [],
@@ -175,12 +175,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 370,
       "line_start": 354,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py",
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -199,11 +199,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1673,
       "line_start": 1645,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -222,11 +222,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1688,
       "line_start": 1678,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -245,11 +245,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1706,
       "line_start": 1691,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -268,11 +268,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1773,
       "line_start": 1763,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -291,11 +291,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1797,
       "line_start": 1776,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -314,12 +314,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1827,
       "line_start": 1816,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py",
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -338,11 +338,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1891,
       "line_start": 1881,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -361,11 +361,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 2896,
       "line_start": 2883,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -384,11 +384,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 4227,
       "line_start": 4137,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -407,11 +407,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 4703,
       "line_start": 4696,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py"
+        "Tests/test_hulk_100.py"
       ],
       "snippet": null
     },
@@ -430,11 +430,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_calibration.py",
+      "file": "Tests/test_calibration.py",
       "line_end": 20,
       "line_start": 20,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_calibration.py:21-21"
+        "Tests/test_calibration.py:21-21"
       ],
       "snippet": null
     },
@@ -453,11 +453,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_extract.py",
+      "file": "Tests/test_extract.py",
       "line_end": 40,
       "line_start": 40,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_extract.py:41-41"
+        "Tests/test_extract.py:41-41"
       ],
       "snippet": null
     },
@@ -476,11 +476,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_extract.py",
+      "file": "Tests/test_extract.py",
       "line_end": 84,
       "line_start": 84,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_extract.py:85-85"
+        "Tests/test_extract.py:85-85"
       ],
       "snippet": null
     },
@@ -499,11 +499,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_gate.py",
+      "file": "Tests/test_gate.py",
       "line_end": 46,
       "line_start": 46,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_gate.py:47-47"
+        "Tests/test_gate.py:47-47"
       ],
       "snippet": null
     },
@@ -522,11 +522,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_gate.py",
+      "file": "Tests/test_gate.py",
       "line_end": 64,
       "line_start": 64,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_gate.py:66-66"
+        "Tests/test_gate.py:66-66"
       ],
       "snippet": null
     },
@@ -545,11 +545,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_handoff.py",
+      "file": "Tests/test_handoff.py",
       "line_end": 89,
       "line_start": 89,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_handoff.py:90-90"
+        "Tests/test_handoff.py:90-90"
       ],
       "snippet": null
     },
@@ -568,11 +568,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_handoff.py",
+      "file": "Tests/test_handoff.py",
       "line_end": 97,
       "line_start": 97,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_handoff.py:98-98"
+        "Tests/test_handoff.py:98-98"
       ],
       "snippet": null
     },
@@ -591,11 +591,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_handoff.py",
+      "file": "Tests/test_handoff.py",
       "line_end": 173,
       "line_start": 173,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_handoff.py:174-174"
+        "Tests/test_handoff.py:174-174"
       ],
       "snippet": null
     },
@@ -614,11 +614,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 348,
       "line_start": 348,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:349-349"
+        "Tests/test_hulk_100.py:349-349"
       ],
       "snippet": null
     },
@@ -637,11 +637,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 350,
       "line_start": 350,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:351-351"
+        "Tests/test_hulk_100.py:351-351"
       ],
       "snippet": null
     },
@@ -660,11 +660,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 617,
       "line_start": 617,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:618-618"
+        "Tests/test_hulk_100.py:618-618"
       ],
       "snippet": null
     },
@@ -683,11 +683,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1129,
       "line_start": 1129,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1131-1131"
+        "Tests/test_hulk_100.py:1131-1131"
       ],
       "snippet": null
     },
@@ -706,11 +706,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1132,
       "line_start": 1132,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1133-1133"
+        "Tests/test_hulk_100.py:1133-1133"
       ],
       "snippet": null
     },
@@ -729,11 +729,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1248,
       "line_start": 1248,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1253-1253"
+        "Tests/test_hulk_100.py:1253-1253"
       ],
       "snippet": null
     },
@@ -752,11 +752,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1264,
       "line_start": 1264,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1269-1269"
+        "Tests/test_hulk_100.py:1269-1269"
       ],
       "snippet": null
     },
@@ -775,11 +775,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1265,
       "line_start": 1265,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1270-1270"
+        "Tests/test_hulk_100.py:1270-1270"
       ],
       "snippet": null
     },
@@ -798,11 +798,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1299,
       "line_start": 1299,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1307-1307"
+        "Tests/test_hulk_100.py:1307-1307"
       ],
       "snippet": null
     },
@@ -821,11 +821,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1300,
       "line_start": 1300,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1308-1308"
+        "Tests/test_hulk_100.py:1308-1308"
       ],
       "snippet": null
     },
@@ -844,11 +844,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 1935,
       "line_start": 1935,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:1936-1936"
+        "Tests/test_hulk_100.py:1936-1936"
       ],
       "snippet": null
     },
@@ -867,11 +867,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 2596,
       "line_start": 2596,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:2597-2597"
+        "Tests/test_hulk_100.py:2597-2597"
       ],
       "snippet": null
     },
@@ -890,13 +890,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 2736,
       "line_start": 2736,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:2737-2737",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:2738-2738",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:2739-2739"
+        "Tests/test_hulk_100.py:2737-2737",
+        "Tests/test_hulk_100.py:2738-2738",
+        "Tests/test_hulk_100.py:2739-2739"
       ],
       "snippet": null
     },
@@ -915,11 +915,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 2754,
       "line_start": 2754,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:2759-2759"
+        "Tests/test_hulk_100.py:2759-2759"
       ],
       "snippet": null
     },
@@ -938,12 +938,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 2856,
       "line_start": 2856,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:2866-2866",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:2875-2875"
+        "Tests/test_hulk_100.py:2866-2866",
+        "Tests/test_hulk_100.py:2875-2875"
       ],
       "snippet": null
     },
@@ -962,11 +962,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3472,
       "line_start": 3472,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3473-3473"
+        "Tests/test_hulk_100.py:3473-3473"
       ],
       "snippet": null
     },
@@ -985,11 +985,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3474,
       "line_start": 3474,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3475-3475"
+        "Tests/test_hulk_100.py:3475-3475"
       ],
       "snippet": null
     },
@@ -1008,13 +1008,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3498,
       "line_start": 3498,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3500-3500",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3510-3510",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3512-3512"
+        "Tests/test_hulk_100.py:3500-3500",
+        "Tests/test_hulk_100.py:3510-3510",
+        "Tests/test_hulk_100.py:3512-3512"
       ],
       "snippet": null
     },
@@ -1033,12 +1033,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3539,
       "line_start": 3539,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3541-3541",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3543-3543"
+        "Tests/test_hulk_100.py:3541-3541",
+        "Tests/test_hulk_100.py:3543-3543"
       ],
       "snippet": null
     },
@@ -1057,11 +1057,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3561,
       "line_start": 3561,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3563-3563"
+        "Tests/test_hulk_100.py:3563-3563"
       ],
       "snippet": null
     },
@@ -1080,11 +1080,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3578,
       "line_start": 3578,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3580-3580"
+        "Tests/test_hulk_100.py:3580-3580"
       ],
       "snippet": null
     },
@@ -1103,11 +1103,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3782,
       "line_start": 3782,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3783-3783"
+        "Tests/test_hulk_100.py:3783-3783"
       ],
       "snippet": null
     },
@@ -1126,11 +1126,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 3858,
       "line_start": 3858,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:3859-3859"
+        "Tests/test_hulk_100.py:3859-3859"
       ],
       "snippet": null
     },
@@ -1149,11 +1149,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py",
+      "file": "Tests/test_hulk_100.py",
       "line_end": 4464,
       "line_start": 4464,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/Tests/test_hulk_100.py:4471-4471"
+        "Tests/test_hulk_100.py:4471-4471"
       ],
       "snippet": null
     },
@@ -1172,11 +1172,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py",
+      "file": "herald/calibration.py",
       "line_end": 102,
       "line_start": 102,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py:114-114"
+        "herald/calibration.py:114-114"
       ],
       "snippet": null
     },
@@ -1195,11 +1195,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py",
+      "file": "herald/calibration.py",
       "line_end": 66,
       "line_start": 66,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py:68-68"
+        "herald/calibration.py:68-68"
       ],
       "snippet": null
     },
@@ -1218,11 +1218,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py",
+      "file": "herald/calibration.py",
       "line_end": 177,
       "line_start": 177,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py:179-179"
+        "herald/calibration.py:179-179"
       ],
       "snippet": null
     },
@@ -1241,11 +1241,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py",
+      "file": "herald/calibration.py",
       "line_end": 178,
       "line_start": 178,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/calibration.py:180-180"
+        "herald/calibration.py:180-180"
       ],
       "snippet": null
     },
@@ -1264,11 +1264,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/claim.py",
+      "file": "herald/claim.py",
       "line_end": 352,
       "line_start": 352,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/claim.py:373-373"
+        "herald/claim.py:373-373"
       ],
       "snippet": null
     },
@@ -1287,11 +1287,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/claim.py",
+      "file": "herald/claim.py",
       "line_end": 353,
       "line_start": 353,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/claim.py:374-374"
+        "herald/claim.py:374-374"
       ],
       "snippet": null
     },
@@ -1310,11 +1310,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/demo.py",
+      "file": "herald/demo.py",
       "line_end": 56,
       "line_start": 56,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/demo.py:85-85"
+        "herald/demo.py:85-85"
       ],
       "snippet": null
     },
@@ -1333,11 +1333,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 198,
       "line_start": 198,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py:200-200"
+        "herald/gate.py:200-200"
       ],
       "snippet": null
     },
@@ -1356,11 +1356,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 427,
       "line_start": 427,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py:459-459"
+        "herald/gate.py:459-459"
       ],
       "snippet": null
     },
@@ -1379,12 +1379,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 430,
       "line_start": 430,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py:436-436",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/gate.py:462-462"
+        "herald/gate.py:436-436",
+        "herald/gate.py:462-462"
       ],
       "snippet": null
     },
@@ -1403,11 +1403,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 465,
       "line_start": 465,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py:476-476"
+        "herald/handoff.py:476-476"
       ],
       "snippet": null
     },
@@ -1426,11 +1426,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 466,
       "line_start": 466,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py:477-477"
+        "herald/handoff.py:477-477"
       ],
       "snippet": null
     },
@@ -1449,11 +1449,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 512,
       "line_start": 512,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py:534-534"
+        "herald/handoff.py:534-534"
       ],
       "snippet": null
     },
@@ -1472,12 +1472,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 507,
       "line_start": 507,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py:515-515",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py:537-537"
+        "herald/handoff.py:515-515",
+        "herald/handoff.py:537-537"
       ],
       "snippet": null
     },
@@ -1496,11 +1496,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 384,
       "line_start": 384,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/handoff.py:385-385"
+        "herald/handoff.py:385-385"
       ],
       "snippet": null
     },
@@ -1519,11 +1519,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/source.py",
+      "file": "herald/source.py",
       "line_end": 134,
       "line_start": 134,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/HERALD/herald/source.py:153-153"
+        "herald/source.py:153-153"
       ],
       "snippet": null
     },
@@ -1542,7 +1542,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/consequence_governance_experiment.py",
+      "file": "herald/consequence_governance_experiment.py",
       "line_end": null,
       "line_start": null,
       "related_files": [],
@@ -1563,7 +1563,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/consequence_governance_experiment.py",
+      "file": "herald/consequence_governance_experiment.py",
       "line_end": 269,
       "line_start": 90,
       "related_files": [],
@@ -1584,7 +1584,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 575,
       "line_start": 402,
       "related_files": [],
@@ -1605,11 +1605,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/Tests/test_consequence_governance_experiment.py",
+      "file": "Tests/test_consequence_governance_experiment.py",
       "line_end": 343,
       "line_start": 328,
       "related_files": [
-        "/home/wking53214/HERALD/Tests/test_consequence_governance_experiment.py"
+        "Tests/test_consequence_governance_experiment.py"
       ],
       "snippet": null
     },
@@ -1628,11 +1628,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/Tests/test_handoff.py",
+      "file": "Tests/test_handoff.py",
       "line_end": 90,
       "line_start": 90,
       "related_files": [
-        "/home/wking53214/HERALD/Tests/test_handoff.py:91-91"
+        "Tests/test_handoff.py:91-91"
       ],
       "snippet": null
     },
@@ -1651,11 +1651,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/Tests/test_handoff.py",
+      "file": "Tests/test_handoff.py",
       "line_end": 98,
       "line_start": 98,
       "related_files": [
-        "/home/wking53214/HERALD/Tests/test_handoff.py:99-99"
+        "Tests/test_handoff.py:99-99"
       ],
       "snippet": null
     },
@@ -1674,11 +1674,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/Tests/test_handoff.py",
+      "file": "Tests/test_handoff.py",
       "line_end": 174,
       "line_start": 174,
       "related_files": [
-        "/home/wking53214/HERALD/Tests/test_handoff.py:175-175"
+        "Tests/test_handoff.py:175-175"
       ],
       "snippet": null
     },
@@ -1697,11 +1697,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/consequence_governance_experiment.py",
+      "file": "herald/consequence_governance_experiment.py",
       "line_end": 33,
       "line_start": 33,
       "related_files": [
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:35-35"
+        "herald/consequence_governance_experiment.py:35-35"
       ],
       "snippet": null
     },
@@ -1720,11 +1720,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/consequence_governance_experiment.py",
+      "file": "herald/consequence_governance_experiment.py",
       "line_end": 101,
       "line_start": 101,
       "related_files": [
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:102-102"
+        "herald/consequence_governance_experiment.py:102-102"
       ],
       "snippet": null
     },
@@ -1743,18 +1743,18 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/consequence_governance_experiment.py",
+      "file": "herald/consequence_governance_experiment.py",
       "line_end": 255,
       "line_start": 255,
       "related_files": [
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:107-107",
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:166-166",
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:151-151",
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:182-182",
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:199-199",
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:226-226",
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:214-214",
-        "/home/wking53214/HERALD/herald/consequence_governance_experiment.py:240-240"
+        "herald/consequence_governance_experiment.py:107-107",
+        "herald/consequence_governance_experiment.py:166-166",
+        "herald/consequence_governance_experiment.py:151-151",
+        "herald/consequence_governance_experiment.py:182-182",
+        "herald/consequence_governance_experiment.py:199-199",
+        "herald/consequence_governance_experiment.py:226-226",
+        "herald/consequence_governance_experiment.py:214-214",
+        "herald/consequence_governance_experiment.py:240-240"
       ],
       "snippet": null
     },
@@ -1773,11 +1773,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 447,
       "line_start": 447,
       "related_files": [
-        "/home/wking53214/HERALD/herald/handoff.py:458-458"
+        "herald/handoff.py:458-458"
       ],
       "snippet": null
     },
@@ -1796,11 +1796,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 448,
       "line_start": 448,
       "related_files": [
-        "/home/wking53214/HERALD/herald/handoff.py:459-459"
+        "herald/handoff.py:459-459"
       ],
       "snippet": null
     },
@@ -1819,11 +1819,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 494,
       "line_start": 494,
       "related_files": [
-        "/home/wking53214/HERALD/herald/handoff.py:516-516"
+        "herald/handoff.py:516-516"
       ],
       "snippet": null
     },
@@ -1842,12 +1842,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 489,
       "line_start": 489,
       "related_files": [
-        "/home/wking53214/HERALD/herald/handoff.py:497-497",
-        "/home/wking53214/HERALD/herald/handoff.py:519-519"
+        "herald/handoff.py:497-497",
+        "herald/handoff.py:519-519"
       ],
       "snippet": null
     },
@@ -1866,11 +1866,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/handoff.py",
+      "file": "herald/handoff.py",
       "line_end": 365,
       "line_start": 365,
       "related_files": [
-        "/home/wking53214/HERALD/herald/handoff.py:366-366"
+        "herald/handoff.py:366-366"
       ],
       "snippet": null
     },
@@ -1889,7 +1889,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 518,
       "line_start": 408,
       "related_files": [],
@@ -1910,11 +1910,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 204,
       "line_start": 204,
       "related_files": [
-        "/home/wking53214/HERALD/herald/gate.py:206-206"
+        "herald/gate.py:206-206"
       ],
       "snippet": null
     },
@@ -1933,11 +1933,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 516,
       "line_start": 516,
       "related_files": [
-        "/home/wking53214/HERALD/herald/gate.py:507-507"
+        "herald/gate.py:507-507"
       ],
       "snippet": null
     },
@@ -1956,11 +1956,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/HERALD/herald/gate.py",
+      "file": "herald/gate.py",
       "line_end": 446,
       "line_start": 446,
       "related_files": [
-        "/home/wking53214/HERALD/herald/gate.py:453-453"
+        "herald/gate.py:453-453"
       ],
       "snippet": null
     },
