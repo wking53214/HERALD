@@ -26,7 +26,8 @@ Decided by the owner on 2026-11-08.
 
 - **`build` spans 193 lines** (`herald/handoff.py`, `ghost-d54ed63aa20d`, major). Decision: accepted and deferred. The function defines the exact bytes of the signed export, which TIE recomputes independently and the pinned-vector tests check. A refactor risks silent format drift. Revisit only with those vector tests as the guard.
 - **`to_cns_result` repeats a statement three times** (`herald/cns_connector.py`, `ghost-60dfd4196d20`, major). Decision: false positive. The three repeats are separate input-validation guards, each with its own error message.
+- **Scanner baseline is stale** (decided 2027-01-01). 77 of the 86 entries in `.ghost_baseline.json` matched nothing in a full scan with ghost_tools 1.12.0 (and with 1.11.0). Decision: remove those 77 and keep the other 9 unchanged. The file was not regenerated, so no unreviewed finding was accepted.
 
 ### 5. Pending owner decisions
 
-- **Scanner baseline is stale.** 73 of the 86 entries in `.ghost_baseline.json` match nothing in the current scan. Recommendation: do not regenerate it, because that would accept unreviewed findings. Owner to decide how to retire the stale entries. Not acted on 2026-11-15: telling which entries are stale needs a ghost_buster scan from the ghost_tools repository, which was not available in that session, and the baseline's entries point at paths on a different machine.
+None.
