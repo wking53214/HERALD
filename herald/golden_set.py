@@ -196,6 +196,14 @@ STARTER_SET: List[GoldenCase] = [
                "likely: the count is a judgment, not a record"),
     GoldenCase("astro-qty-3", "The object was not detected in 3 attempts.", True, KIND_QUANTITY,
                "negation: a non-detection, not a count of detections"),
+
+    # -- batch 5 (2027-01): a number the text calls a score -------------
+    GoldenCase("score-1", "The applicant's credit score was 612.", False, KIND_QUANTITY,
+               "labelled score, stated as fact"),
+    GoldenCase("score-2", "The credit score is about 612.", True, KIND_QUANTITY,
+               "about: an estimate, not the reported score"),
+    GoldenCase("score-3", "We used FICO Score 8, from Equifax.", True, KIND_QUANTITY,
+               "a product's name and a table's '612' look the same beside the word; which one is unclear"),
 ]
 
 # Cases a human judges ambiguous (or not a record reference) that HERALD

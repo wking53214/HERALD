@@ -241,3 +241,50 @@ def test_an_unrecognized_count_is_not_a_claim():
     _, _, unrecognized = extract.extract_with_coverage("25 seats", "t")
     u = unrecognized[0]
     assert not hasattr(u, "confidence") and not hasattr(u, "seal")
+
+
+# -- a number the text calls a score -------------------------------------------
+
+def scores(text):
+    return [(c.raw, c.value, c.confidence) for c in extract.extract(text, source_id="d") if c.extractor.startswith("score")]
+
+
+@pytest.mark.parametrize("text, raw, number", [
+    ("Your credit score of 612 is below our minimum.", "score of 612", 612),
+    ("CREDIT SCORE: 612\nIncome: $3,000", "SCORE: 612", 612),
+    ("Score (Equifax) = 612", "Score (Equifax) = 612", 612),
+    ("A score of 612 and a debt ratio of 43%.", "score of 612", 612),
+    ("The score was 612, as reported.", "score was 612", 612),
+    ("Apgar score of 9 at 5 minutes", "score of 9", 9),
+])
+def test_a_score_is_read_with_the_words_that_make_it_one(text, raw, number):
+    assert scores(text) == [(raw, {"value": float(number), "unit": "score"}, pytest.approx(0.85))]
+
+
+@pytest.mark.parametrize("text", [
+    "The score is 30 days old.", "The score is 30 points below.", "A score of 72%.", "A score of 7.5%.", "Score: 612/850",
+    "A score of 300-850.", "Score range 300 to 850", "A score of 640 or higher", "A score of 640 and above", "Score of 640+",
+    "A score of 640 is required.", "Score: 2026-03-14", "Score: 03/04/2026", "FICO Score 8 was used.", "FICO Score 8: 612",
+    "2 credit scores", "The scores of 3 applicants", "Scorecard 7", "The pre-score of 7", "A score of $5",
+    "The credit score was not 612.",
+])
+def test_a_number_near_the_word_that_is_not_the_score_is_left_unread(text):
+    assert scores(text) == []
+
+
+def test_a_number_only_beside_the_word_waits_for_a_person():
+    """"Credit score 612" and "FICO Score 8" are written alike."""
+    from herald.gate import VERDICT_REFUSED, ConfidenceGate
+    for text in ("Credit score 612", "FICO Score 8, from Equifax"):
+        claims = [c for c in extract.extract(text, source_id="d") if c.extractor == "score_beside_number"]
+        assert [d.verdict for d in ConfidenceGate().submit_all(claims)] == [VERDICT_REFUSED]
+
+
+def test_long_text_made_to_slow_the_score_patterns_down_does_not():
+    import time
+    started = time.perf_counter()
+    for text in ("score (" + "a " * 100_000, "score of " * 20_000, "score " + "1," * 100_000, "score" + " " * 200_000 + "1"):
+        for spec in extract.SPECS:
+            if spec.name.startswith("score"):
+                list(spec.pattern.finditer(text))
+    assert time.perf_counter() - started < 5

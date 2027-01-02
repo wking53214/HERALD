@@ -156,6 +156,10 @@ def _norm_quantity(m: re.Match) -> Optional[Dict[str, object]]:
     return {"value": value, "unit": m.group("unit").lower()}
 
 
+def _norm_score(m: re.Match) -> Optional[Dict[str, object]]:
+    return {"value": float(m.group("num").replace(",", "")), "unit": "score"}
+
+
 def _norm_duration(m: re.Match) -> Optional[Dict[str, object]]:
     try:
         value = float(m.group("num").replace(",", ""))
@@ -168,6 +172,18 @@ def _norm_duration(m: re.Match) -> Optional[Dict[str, object]]:
 def _norm_reference(m: re.Match) -> Optional[str]:
     return m.group(0).upper()
 
+
+# A number the text itself calls a score. Whose score, on what scale and whether it is good are the reader's business.
+# The number has to end there: what may follow it is listed, because "the score is 30 days old", "score of 72%" and
+# "score: 612/850" hold a number that is not the score, or not the whole of it. Anything else is left unread, and so is
+# a bound ("a score of 640 or higher", "is required"), which is nobody's score.
+_SCORE_NUMBER = r"(?P<num>\d(?:[\d,]{0,24}\d)?(?:\.\d+)?)"
+_SCORE_STOP = r"[^\S\n]{0,4}(?:\Z|\n|[.;,](?!\d)"
+_SCORE_GOES_ON = (
+    r"\s(?:and(?!\s(?:above|over|up|higher|better|more|greater|below|under|lower|less)\b)"
+    r"|(?:is|was)(?!\s(?:the\s)?(?:required|needed|necessary|minimum|maximum|threshold|cutoff)\b)"
+    r"|on|as|at|for|in|from|with|which|that|when|while|but|because|does|did|falls|fell|has|had|reported|pulled)\b"
+)
 
 SPECS: List[ExtractorSpec] = [
     ExtractorSpec(
@@ -235,6 +251,26 @@ SPECS: List[ExtractorSpec] = [
             re.IGNORECASE,
         ),
         normalize=_norm_quantity,
+    ),
+    ExtractorSpec(
+        # "score of 612", "Credit score: 612", "Score (Equifax) = 612", "the score was about 612"
+        name="score", kind=KIND_QUANTITY, base_confidence=0.85,
+        pattern=re.compile(
+            r"(?<![\w-])score(?:\s?\([A-Za-z][A-Za-z ,.&'-]{0,39}\))?"
+            r"(?:\s(?:of|is|was)\s|[^\S\n]{0,4}[:=][^\S\n]{0,8})"
+            r"(?:(?:about|around|approximately|roughly|estimated)\s)?"
+            + _SCORE_NUMBER + r"(?=" + _SCORE_STOP + r"|\))|" + _SCORE_GOES_ON + r")",
+            re.IGNORECASE,
+        ),
+        normalize=_norm_score,
+    ),
+    ExtractorSpec(
+        # "Credit score 612" in a table, and "FICO Score 8", which is the name of a product. The text does not say
+        # which, so this stays under the gate's default threshold, as us_date does, for a person to settle.
+        name="score_beside_number", kind=KIND_QUANTITY, base_confidence=0.70,
+        pattern=re.compile(
+            r"(?<![\w-])score[^\S\n]{1,8}" + _SCORE_NUMBER + r"(?=" + _SCORE_STOP + r"))", re.IGNORECASE),
+        normalize=_norm_score,
     ),
     ExtractorSpec(
         name="structured_reference", kind=KIND_REFERENCE, base_confidence=0.92,
