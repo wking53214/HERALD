@@ -39,7 +39,7 @@ before extraction. handoff.read() does not call it.
 Source → extract candidate claims → bind each claim to a span → gate on confidence and ambiguity → typed handoff.
 
 - **Source.** A `SourceDocument` carries an id, its text, and a declared standing: record, attestation, derived or unknown. The source is judged before extraction (`source.py`).
-- **Claims.** Domain-agnostic kinds only: dates, amounts, percentages, quantities, durations, references (`extract.py`, `claim.py`). Each claim keeps a span, the source id, a text hash, and the standing (`binding.py`, `lineage.py`).
+- **Claims.** Domain-agnostic kinds only: dates, amounts, percentages, quantities, durations, references (`extract.py`, `claim.py`). A number the text calls a score is a quantity (see `docs/CALIBRATION.md` for what is and is not read). Each claim keeps a span, the source id, a text hash, and the standing (`binding.py`, `lineage.py`).
 - **Boundary.** A claim whose kind is a governed determination, such as a legal or compliance judgment, is refused at construction (`boundary.py`, `CONSTITUTION.md` section 1).
 - **Gate.** Each claim is admitted, refused pending a named human, or blocked. Blocked means the integrity check failed, and no human can reverse it (`gate.py`).
 - **Handoff.** Admitted and refused claims, with reasons, in one signed export (`handoff.py`). Refused claims stay in the export, so a consumer can see what was held back and why.
@@ -108,10 +108,10 @@ HERALD works with CNS absent. Its tests cover both cases.
 | Test command | `python -m pytest Tests`. `conftest.py` leaves out (`collect_ignore`) the connector tests when cns is absent and the absence tests when it is present. It never skips a test: any skip or XPASS fails the run. |
 | Lint and security | ruff 0.15.22 clean (re-run 2026-11-16 before PR #49 merged; the CI lint step also passed at `5540c6e`). bandit at the CI threshold (`-ll`, medium and above) clean. One low-severity finding, `calibration.py`: the constant `VERDICT_PASS` is flagged as a possible password string. Measured 2026-11-08 at `392dfd0`; re-checked 2026-11-10 at `63ed11b` with the same result. |
 | CI on main | Green at `5540c6e` on 2026-11-16: `test` (Python 3.12) and `cns` (Python 3.11 and 3.12). The CI matrix is Python 3.11, 3.12 and 3.13 from this PR onward; before it, `test` ran on 3.12 only and `cns` on 3.11 and 3.12. Python 3.10 is unsupported (`requires-python >=3.11`). |
-| Calibration | 65-case starter set: 64 pass, 0 false confidence, 1 over-caution (tracked, not blocking). Run 2026-11-19 (batches 2 to 4 add clinical-administrative, legal and astrophysics text). Eleven further cases are recorded as known gaps (HERALD is falsely confident on them) and asserted to still fail; see docs/CALIBRATION.md. |
+| Calibration | 68-case starter set: 67 pass, 0 false confidence, 1 over-caution (tracked, not blocking). Run 2027-01-02 (batches 2 to 4 add clinical-administrative, legal and astrophysics text; batch 5 adds scores). Eleven further cases are recorded as known gaps (HERALD is falsely confident on them) and asserted to still fail; see docs/CALIBRATION.md. |
 | CNS pin | Optional `cns` extra, pinned to tag v5.0.0 (`pyproject.toml`). The `cns` CI jobs install it; see the row for tests with CNS. |
 | Consumers | TIE reads the export as data and does not import HERALD. CNS imports HERALD in its integration harness only. Spine imports HERALD in `src/spine/readers.py` and pins it at `bd2908d` in its `pyproject.toml`. observe-perceive's `herald_ccc_adapter.py` reads the export as plain data and does not import HERALD. No production system imports HERALD. |
-| Commercial status | HERALD's value depends on pairing it with a specific field (for example, lending), because its calibration set is small (65 cases). |
+| Commercial status | HERALD's value depends on pairing it with a specific field (for example, lending), because its calibration set is small (68 cases). |
 
 The code hash changes whenever a `.py` file in the `herald` package changes, so a consumer pin recorded at an older commit must be re-recorded when the consumer moves to a newer one.
 

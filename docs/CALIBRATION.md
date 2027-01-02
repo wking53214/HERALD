@@ -15,26 +15,26 @@ The gate runs against `starter_set()` in `herald/golden_set.py`, with a confiden
 
 | Item | Value |
 |---|---|
-| Cases | 65 |
-| Clear (HERALD should be confident) | 29 |
-| Ambiguous (HERALD must flag) | 36 |
-| Claim kinds covered | amount 23, date 14, duration 11, percent 5, quantity 5, reference 7 |
+| Cases | 68 |
+| Clear (HERALD should be confident) | 30 |
+| Ambiguous (HERALD must flag) | 38 |
+| Claim kinds covered | amount 23, date 14, duration 11, percent 5, quantity 8, reference 7 |
 | Claim kinds not covered | none. The reference kind matches only structured ID tokens such as INV-20481, not cross-references such as Section 4.2 |
 | Recorded gaps | 11, in `KNOWN_GAPS` (see below) |
-| Language | English only. Domains: lending and call handling (batches 0 and 1), clinical-administrative text (batch 2: admissions, billing, record IDs), legal drafting (batch 3), astrophysics observation notes (batch 4) |
-| Set identity | `herald/golden_set.py`, SHA-256 prefix `a9e2fcdfea37` |
+| Language | English only. Domains: lending and call handling (batches 0 and 1), clinical-administrative text (batch 2: admissions, billing, record IDs), legal drafting (batch 3), astrophysics observation notes (batch 4), scores (batch 5) |
+| Set identity | `herald/golden_set.py`, SHA-256 prefix `47cbc9e5db53` |
 
 ## Latest run
 
-Run on 2026-11-19 on the batch 3 and 4 branch (base `ed5d081`):
+Run on 2027-01-02 on the score branch (base `9526075`):
 
-- Passed: 64 of 65
+- Passed: 67 of 68
 - False confidence: 0 (blocking)
 - Over-caution: 1 (tracked): `legal-dur-3`, "Payment is due no later than 30 days after receipt." scores 0.60 because "no" matches the negation list, though the deadline is firm
 - No extraction: 0
 - Gate result: not blocking
 
-Earlier runs: 24 of 24 on 2026-11-08 (`4e86a1b`) and 2026-11-10 (`63ed11b`), 32 of 32 on 2026-11-16 after batch 1, and 43 of 43 on 2026-11-19 after batch 2.
+Earlier runs: 24 of 24 on 2026-11-08 (`4e86a1b`) and 2026-11-10 (`63ed11b`), 32 of 32 on 2026-11-16 after batch 1, 43 of 43 on 2026-11-19 after batch 2, and 64 of 65 the same day after batches 3 and 4.
 
 ## Recorded gaps
 
@@ -52,6 +52,17 @@ Closed: `probably` and `apparently` were not on the hedge list, so guesses staye
 
 Batch 2 also tried "Records show 3 visits, none confirmed.": nothing was extracted, because "visits" is not a recognised quantity unit. That is an extractor coverage limit, not a calibration case, so it is recorded here only.
 
+## What is read as a score
+
+A number the text itself calls a score ("score of 612", "Credit score: 612") is a quantity with the unit `score`. HERALD does not
+say what kind of score, whose, or whether it is good.
+
+- A number only beside the word ("Credit score 612" in a table, "FICO Score 8", a product's name) is reported at 0.70, under the
+  gate's default threshold, so it waits for a named person.
+- **Not read:** a number with a unit, a range or a bound ("612/850", "640 or higher", "640 is required"), one written before the
+  word ("a 612 score"), one after a brand name alone ("FICO 612"), and one split from the word by other words ("score from Equifax: 612").
+- **Can be misread:** a list number after a colon ("Score: 1. First item").
+
 ## Limits found in batches 3 and 4
 
 - **"may" in legal drafting.** HERALD flags every "may" as a modal. In a contract "the Seller may terminate" usually grants a right and says nothing uncertain about the date, but in a forecast it does. The detector cannot tell the two uses apart, so a permissive "may" is treated as doubt. No case was added: whether the date is unclear depends on a reading HERALD does not make (`CONSTITUTION.md` section 1), and a human could argue either way.
@@ -60,8 +71,8 @@ Batch 2 also tried "Records show 3 visits, none confirmed.": nothing was extract
 
 ## What this does not establish
 
-- Behavior on text outside the 65 cases, including other kinds, longer documents, and other languages.
+- Behavior on text outside the 68 cases, including other kinds, longer documents, and other languages.
 - Whether the threshold of 0.75 is right for any use. It was chosen for this set.
 - Extraction recall: a claim HERALD never extracts is not counted anywhere.
 
-A set of 65 cases is small. Adding cases for other domains, and a measure of recall, would make these numbers mean more.
+A set of 68 cases is small. Adding cases for other domains, and a measure of recall, would make these numbers mean more.
